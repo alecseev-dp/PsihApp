@@ -1,16 +1,5 @@
-# Compiled class file
+# Compiled class and package files
 *.class
-
-# Log file
-*.log
-
-# BlueJ files
-*.ctxt
-
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
-
-# Package Files #
 *.jar
 *.war
 *.nar
@@ -19,6 +8,17 @@
 *.tar.gz
 *.rar
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+# Java tooling
+*.ctxt
+.mtj.tmp/
 hs_err_pid*
 replay_pid*
+target/
+
+# Local configuration and editor files
+.env
+.env.local
+*.log
+.DS_Store
+.vscode/
+.github/modernize/java-upgrade/
